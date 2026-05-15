@@ -1,0 +1,24 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>images/logo.png</file>
+        <file>images/search.png</file>
+        <file>images/audio.png</file>
+        <file>images/main.png</file>
+        <file>images/video.png</file>
+        <file>images/printscreen.png</file>
+        <file>images/screenshot.png</file>
+        <file>images/backout.png</file>
+        <file>images/brush.png</file>
+        <file>images/toolicons/download.png</file>
+        <file>images/toolicons/record-w.png</file>
+        <file>images/toolicons/upload-w.png</file>
+        <file>images/toolicons/video-trim.png</file>
+        <file>images/toolicons/video-trim-w.png</file>
+        <file>images/toolicons/video2gif.png</file>
+        <file>images/toolicons/video2gif-w.png</file>
+        <file>images/toolicons/photo-remove-watermark.png</file>
+        <file>images/toolicons/video-add-watermark.png</file>
+        <file>images/toolicons/video-remove-watermark.png</file>
+        <file>images/toolicons/video-snapshot.png</file>
+    </qresource>
+</RCC>
