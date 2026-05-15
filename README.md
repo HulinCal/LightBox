@@ -1,6 +1,8 @@
 # LightBox
 
 一个基于Qt开发的多功能多媒体工具箱应用程序。
+软件就界面：
+![软件界面](https://github.com/HulinCal/LightBox/blob/main/images/screen.png?raw=true){target="_blank"}
 
 ## 功能特性
 
